@@ -1,9 +1,11 @@
-# 💫 Drashti Patel
+# 💫 About Me
 
-🎓 Computer Engineering Student | 💻 Full Stack & AI Enthusiast | 🚀 Open Source Contributor
-
-Passionate about building modern web applications, exploring Artificial Intelligence, and contributing to impactful projects.  
-Currently learning Full Stack Development, Machine Learning, and Cloud Technologies while improving problem-solving and development skills.
+🎓 Computer Engineering Student passionate about technology  
+💻 Building projects using HTML, CSS, JavaScript & C++  
+🌱 Currently exploring AI, Machine Learning & Full Stack Development  
+🤝 Open to collaborating on Open Source and Hackathon Projects  
+📚 Always learning new technologies and improving problem-solving skills  
+⚡ Fun fact: I enjoy converting ideas into creative digital experiences ✨
 
 ---
 
@@ -14,6 +16,7 @@ Currently learning Full Stack Development, Machine Learning, and Cloud Technolog
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/drashti_p14)
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:drashtipatelce14@gmail.com)
+
 ---
 
 # 💻 Tech Stack
@@ -60,10 +63,16 @@ Currently learning Full Stack Development, Machine Learning, and Cloud Technolog
 
 ---
 
-## ✨ Quote
+## ✨ Random Dev Quote
 
-> "Code. Learn. Build. Repeat."
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ---
 
+## 👀 Profile Views
+
 ![](https://komarev.com/ghpvc/?username=drashti8175&style=for-the-badge)
+
+---
+
+> "Code. Learn. Build. Repeat."
